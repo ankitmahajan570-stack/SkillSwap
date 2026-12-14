@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g_game-development" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110d24"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="r_game-development" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g_game-development)"/>
+  <rect width="800" height="600" fill="url(#r_game-development)"/>
+  <g opacity="0.95"><rect x="175" y="185" width="450" height="205" rx="95" fill="#1e1b4b" stroke="#a855f7" stroke-width="3"/><line x1="285" y1="245" x2="285" y2="330" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round"/><line x1="242" y1="287" x2="328" y2="287" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round"/><circle cx="510" cy="255" r="14" fill="#22d3ee"/><circle cx="555" cy="295" r="14" fill="#f472b6"/><circle cx="465" cy="295" r="14" fill="#a855f7"/><circle cx="510" cy="335" r="14" fill="#10b981"/></g>
+  <rect x="0" y="470" width="800" height="130" fill="#020617" fill-opacity="0.78"/>
+  <text x="48" y="525" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Game Development</text>
+  <text x="48" y="562" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">Unity · Shaders · Physics</text>
+</svg>

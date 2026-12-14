@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g_microsoft-office-excel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1815"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="r_microsoft-office-excel" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#16a34a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g_microsoft-office-excel)"/>
+  <rect width="800" height="600" fill="url(#r_microsoft-office-excel)"/>
+  <g opacity="0.95"><rect x="150" y="110" width="500" height="340" rx="16" fill="#14261f" stroke="#22c55e" stroke-opacity="0.5" stroke-width="2"/><line x1="150" y1="180" x2="650" y2="180" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2"/><line x1="150" y1="250" x2="650" y2="250" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1.5"/><line x1="150" y1="320" x2="650" y2="320" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1.5"/><line x1="300" y1="110" x2="300" y2="450" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2"/><line x1="470" y1="110" x2="470" y2="450" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1.5"/><rect x="175" y="132" width="100" height="26" rx="5" fill="#22c55e" fill-opacity="0.45"/></g>
+  <rect x="0" y="470" width="800" height="130" fill="#020617" fill-opacity="0.78"/>
+  <text x="48" y="525" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Office & Excel</text>
+  <text x="48" y="562" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">Pivot · XLOOKUP · Dashboards</text>
+</svg>

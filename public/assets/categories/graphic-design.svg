@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g_graphic-design" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181028"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="r_graphic-design" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g_graphic-design)"/>
+  <rect width="800" height="600" fill="url(#r_graphic-design)"/>
+  <g opacity="0.95"><circle cx="320" cy="250" r="115" fill="#ec4899" fill-opacity="0.28" stroke="#f472b6" stroke-width="2"/><rect x="360" y="140" width="210" height="210" rx="24" fill="#8b5cf6" fill-opacity="0.28" stroke="#a78bfa" stroke-width="2"/><polygon points="400,110 510,330 290,330" fill="#06b6d4" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2"/></g>
+  <rect x="0" y="470" width="800" height="130" fill="#020617" fill-opacity="0.78"/>
+  <text x="48" y="525" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Graphic Design</text>
+  <text x="48" y="562" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">Typography · Brand · Vectors</text>
+</svg>

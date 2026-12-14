@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g_competitive-programming" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="r_competitive-programming" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g_competitive-programming)"/>
+  <rect width="800" height="600" fill="url(#r_competitive-programming)"/>
+  <g opacity="0.95"><line x1="400" y1="125" x2="260" y2="240" stroke="#a78bfa" stroke-width="3"/><line x1="400" y1="125" x2="540" y2="240" stroke="#a78bfa" stroke-width="3"/><line x1="260" y1="240" x2="185" y2="365" stroke="#38bdf8" stroke-width="3"/><line x1="260" y1="240" x2="335" y2="365" stroke="#38bdf8" stroke-width="3"/><line x1="540" y1="240" x2="465" y2="365" stroke="#38bdf8" stroke-width="3"/><line x1="540" y1="240" x2="615" y2="365" stroke="#38bdf8" stroke-width="3"/><circle cx="400" cy="125" r="28" fill="#7c3aed" stroke="#ddd6fe" stroke-width="2"/><circle cx="260" cy="240" r="24" fill="#2563eb" stroke="#bfdbfe" stroke-width="2"/><circle cx="540" cy="240" r="24" fill="#2563eb" stroke="#bfdbfe" stroke-width="2"/><circle cx="185" cy="365" r="20" fill="#0891b2"/><circle cx="335" cy="365" r="20" fill="#0891b2"/><circle cx="465" cy="365" r="20" fill="#0891b2"/><circle cx="615" cy="365" r="20" fill="#0891b2"/></g>
+  <rect x="0" y="470" width="800" height="130" fill="#020617" fill-opacity="0.78"/>
+  <text x="48" y="525" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Competitive Coding</text>
+  <text x="48" y="562" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">Graphs · DP · Complexity</text>
+</svg>

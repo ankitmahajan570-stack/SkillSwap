@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: skillswap-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: skillswap-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: SKILLSWAP_DATA_DIR
+        value: /var/data
+      - key: SKILLSWAP_SECRET_KEY
+        generateValue: true
+      - key: SKILLSWAP_DEMO_MODE
+        value: "false"
+      - key: CORS_ORIGINS
+        value: https://your-frontend.vercel.app
